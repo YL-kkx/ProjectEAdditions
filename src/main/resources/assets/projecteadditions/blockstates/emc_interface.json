@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "mode=filter": { "model": "projecteadditions:emc_interface_filtered" },
+    "mode=ignore": { "model": "projecteadditions:emc_interface_ignore" }
+  }
+}

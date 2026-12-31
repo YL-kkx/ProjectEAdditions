@@ -1,0 +1,19 @@
+[
+  {
+    "modid": "${mod_id}",
+    "name": "${mod_name}",
+    "description": "Extends native JEI + transfers with ProjectE knowledge and EMC.",
+    "version": "${mod_version}",
+    "mcversion": "1.12.2",
+    "authorList": [
+      "ylkkx"
+    ],
+    "requiredFeatures": {},
+    "dependencies": [
+      "required-after:forge",
+      "required-after:projecte",
+      "required-after:jei",
+      "required-after:mixinbooter"
+    ]
+  }
+]

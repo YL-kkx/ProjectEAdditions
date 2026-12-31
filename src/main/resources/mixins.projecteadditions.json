@@ -1,0 +1,20 @@
+{
+  "package": "com.ylkkx.projecteadditions.mixin",
+  "required": true,
+  "plugin": "com.ylkkx.projecteadditions.mixin.ProjectEAdditionsMixinPlugin",
+  "refmap": "mixins.projecteadditions.refmap.json",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "target": "@env(DEFAULT)",
+  "mixins": [],
+  "server": [],
+  "client": [
+    "client.MixinRecipeTransferUtil",
+    "client.MixinTransferError",
+    "client.MixinRecipeTransferButton",
+    "client.MixinRecipeTransferErrorSlots"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
