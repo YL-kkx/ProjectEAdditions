@@ -1,0 +1,568 @@
+﻿.\gradlew.bat : WARNING: A restricted method in java.lang.System has been called
+所在位置 行:15 字符: 2245
++ ...  D:\forge\JEIPe; .\gradlew.bat runClient --console=plain 2>&1 | Out-F ...
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A rest...has been called:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnam
+ed module (file:/C:/Users/֣����/.gradle/wrapper/dists/gradle-9.7.0-bin/d4tj7w02tcgubx9zk9hbippn6/gradle-9.7.0/lib/nativ
+e-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Starting a Gradle Daemon, 3 incompatible and 5 stopped Daemons could not be reused, use --status for details
+> Task :downloadAssetManifest SKIPPED
+> Task :extractNatives2 UP-TO-DATE
+> Task :compileInjectedInterfacesJava NO-SOURCE
+> Task :downloadVanillaAssets
+> Task :extractDependencyATs UP-TO-DATE
+> Task :generateForgeSrgMappings SKIPPED
+> Task :downloadVanillaJars SKIPPED
+> Task :mergeVanillaSidedJars SKIPPED
+> Task :deobfuscateMergedJarToSrg SKIPPED
+> Task :downloadFernflower SKIPPED
+> Task :decompileSrgJar SKIPPED
+> Task :cleanupDecompSrgJar SKIPPED
+> Task :patchDecompiledJar SKIPPED
+> Task :applyJST SKIPPED
+> Task :remapDecompiledJar SKIPPED
+> Task :decompressDecompiledSources UP-TO-DATE
+> Task :processInjectedInterfacesResources NO-SOURCE
+> Task :injectedInterfacesClasses UP-TO-DATE
+> Task :compilePatchedMcJava UP-TO-DATE
+> Task :processPatchedMcResources UP-TO-DATE
+> Task :patchedMcClasses UP-TO-DATE
+> Task :compileApiJava NO-SOURCE
+> Task :processApiResources NO-SOURCE
+> Task :apiClasses UP-TO-DATE
+> Task :injectTags UP-TO-DATE
+> Task :compileInjectedTagsJava UP-TO-DATE
+> Task :createMcLauncherFiles UP-TO-DATE
+> Task :compileMcLauncherJava UP-TO-DATE
+> Task :processInjectedTagsResources NO-SOURCE
+> Task :injectedTagsClasses UP-TO-DATE
+> Task :processMcLauncherResources NO-SOURCE
+> Task :mcLauncherClasses UP-TO-DATE
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :jar UP-TO-DATE
+> Task :packageMcLauncher UP-TO-DATE
+> Task :packagePatchedMc UP-TO-DATE
+
+> Task :runClient
+[21:21:47] [main/INFO] [GradleStart]: userProperties: {}
+[21:21:47] [main/INFO] [GradleStart]: assetsDir: C:\Users\郑龙鑫\.gradle\caches\retro_futura_gradle\assets
+[21:21:47] [main/INFO] [GradleStart]: assetIndex: 1.12.2
+[21:21:47] [main/INFO] [GradleStart]: version: FML_DEV
+[21:21:47] [main/INFO] [GradleStart]: username: Developer
+[21:21:47] [main/INFO] [GradleStart]: Extra: [--gameDir, D:\forge\JEIPe\run, --uuid, 31c4910d-9b69-4725-8969-9ed53ac8a7dc]
+[21:21:47] [main/INFO] [GradleStart]: Found and added coremod: com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
+[21:21:47] [main/INFO] [GradleStart]: Found and added coremod: com.cleanroommc.stripforgereq.StripLatestForgeRequirements
+[21:21:47] [main/INFO] [GradleStart]: Found and added coremod: zone.rong.mixinbooter.MixinBooterPlugin
+[21:21:47] [main/INFO] [GradleStart]: Running with arguments: [--userProperties, {}, --assetsDir, C:\Users\郑龙鑫\.gradle\caches\retro_futura_gradle\assets, --assetIndex, 1.12.2, --accessToken{REDACTED}, --version, FML_DEV, --username, Developer, --tweakClass, net.minecraftforge.fml.common.launcher.FMLTweaker, --gameDir, D:\forge\JEIPe\run, --uuid, 31c4910d-9b69-4725-8969-9ed53ac8a7dc, --tweakClass, net.minecraftforge.gradle.tweakers.CoremodTweaker]
+[21:21:47] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[21:21:47] [main/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[21:21:47] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.CoremodTweaker
+[21:21:47] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLTweaker
+[21:21:47] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2847 for Minecraft 1.12.2 loading
+[21:21:47] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_452, running on Windows 10:amd64:10.0, installed at C:\Users\郑龙鑫\.gradle\jdks\azul_systems__inc_-8-amd64-windows.2\jre
+[21:21:47] [main/ERROR] [FML]: Apache Maven library folder was not in the format expected. Using default libraries directory.
+[21:21:47] [main/ERROR] [FML]: Full: C:\Users\郑龙鑫\.gradle\caches\modules-2\files-2.1\org.apache.maven\maven-artifact\3.5.3\7dc72b6d6d8a6dced3d294ed54c2cc3515ade9f4\maven-artifact-3.5.3.jar
+[21:21:47] [main/ERROR] [FML]: Trimmed: c:/users/郑龙鑫/.gradle/caches/modules-2/files-2.1/org.apache.maven/maven-artifact/3.5.3/
+[21:21:47] [main/INFO] [FML]: Managed to load a deobfuscated Minecraft name- we are in a deobfuscated environment. Skipping runtime deobfuscation
+[21:21:47] [main/INFO] [FML]: Detected deobfuscated environment, loading log configs for colored console logs.
+2026-12-05 21:21:48,152 main WARN Disabling terminal, you're running in an unsupported environment.
+[21:21:48] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin), we are in deobf and it's a forge core plugin
+[21:21:48] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin), we are in deobf and it's a forge core plugin
+[21:21:48] [main/INFO] [FML]: Found a command line coremod : com.cleanroommc.stripforgereq.StripLatestForgeRequirements
+[21:21:48] [main/WARN] [FML]: The coremod com.cleanroommc.stripforgereq.StripLatestForgeRequirements does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[21:21:48] [main/INFO] [FML]: Ignoring missing certificate for coremod StripLatestForgeRequirements (com.cleanroommc.stripforgereq.StripLatestForgeRequirements), as this is probably a dev workspace
+[21:21:48] [main/INFO] [FML]: Found a command line coremod : com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
+[21:21:48] [main/WARN] [FML]: The coremod com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[21:21:48] [main/INFO] [FML]: Ignoring missing certificate for coremod OSXNarratorBlocker (com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker), as this is probably a dev workspace
+[21:21:48] [main/INFO] [FML]: Found a command line coremod : zone.rong.mixinbooter.MixinBooterPlugin
+[21:21:48] [main/WARN] [FML]: The coremod zone.rong.mixinbooter.MixinBooterPlugin does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[21:21:48] [main/INFO] [FML]: Ignoring missing certificate for coremod MixinBooter (zone.rong.mixinbooter.MixinBooterPlugin), as this is probably a dev workspace
+[21:21:48] [main/INFO] [CleanMix]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/%e9%83%91%e9%be%99%e9%91%ab/.gradle/caches/modules-2/files-2.1/zone.rong/mixinbooter/11.18/c67dcd7dba9acdf0ec59ee89ddfd63c6393ca226/mixinbooter-11.18.jar Service=MixinBooter Env=CLIENT
+/**********************************************************************************************************************
+************************************************************************************************************/
+/*                                                                                                      SpongePowered M
+IXIN                                                                                                       */
+/**********************************************************************************************************************
+************************************************************************************************************/
+/*                                         Code source : file:/C:/Users/%e9%83%91%e9%be%99%e9%91%ab/.gradle/caches/modu
+les-2/files-2.1/zone.rong/mixinbooter/11.18/c67dcd7dba9acdf0ec59ee89ddfd63c6393ca226/mixinbooter-11.18.jar */
+/*                                    Internal Version : 0.8.7                                                         
+                                                                                                           */
+/*                                        Java Version : 1.8 (supports compatibility 6-8)                              
+                                                                                                           */
+/*                         Default Compatibility Level : JAVA_6                                                        
+                                                                                                           */
+/*                   Max Effective Compatibility Level : JAVA_8                                                        
+                                                                                                           */
+/*                                Detected ASM Version : ASM 5.2 (ASM5)                                                
+                                                                                                           */
+/*                          Detected ASM Supports Java : Up to Java 1.8 (class file version 52.0)                      
+                                                                                                           */
+/**********************************************************************************************************************
+************************************************************************************************************/
+/*                                        Service Name : MixinBooter                                                   
+                                                                                                           */
+/*                                 Mixin Service Class : zone.rong.mixinbooter.service.MixinBooterService              
+                                                                                                           */
+/*                       Global Property Service Class : org.spongepowered.asm.service.mojang.Blackboard               
+                                                                                                           */
+/*                                 Logger Adapter Type : Log4j2 (via LaunchWrapper)                                    
+                                                                                                           */
+/**********************************************************************************************************************
+************************************************************************************************************/
+/*                                         mixin.debug : <false>                                                       
+                                                                                                           */
+/*                                  mixin.debug.export : - <true>                                                      
+                                                                                                           */
+/*                           mixin.debug.export.filter : - - <null>                                                    
+                                                                                                           */
+/*                        mixin.debug.export.decompile : - - <true>                                                    
+                                                                                                           */
+/*                  mixin.debug.export.decompile.async : - - - <true>                                                  
+                                                                                                           */
+/* mixin.debug.export.decompile.mergeGenericSignatures : - - - <true>                                                  
+                                                                                                           */
+/*                                  mixin.debug.verify : - <false>                                                     
+                                                                                                           */
+/*                                 mixin.debug.verbose : - <false>                                                     
+                                                                                                           */
+/*                         mixin.debug.countInjections : - <false>                                                     
+                                                                                                           */
+/*                                  mixin.debug.strict : - <false>                                                     
+                                                                                                           */
+/*                           mixin.debug.strict.unique : - - <false>                                                   
+                                                                                                           */
+/*                          mixin.debug.strict.targets : - - <false>                                                   
+                                                                                                           */
+/*                                mixin.debug.profiler : - <false>                                                     
+                                                                                                           */
+/*                           mixin.dumpTargetOnFailure : <false>                                                       
+                                                                                                           */
+/*                                        mixin.checks : <false>                                                       
+                                                                                                           */
+/*                             mixin.checks.interfaces : - <true>                                                      
+                                                                                                           */
+/*                      mixin.checks.interfaces.strict : - - <true>                                                    
+                                                                                                           */
+/*                             mixin.ignoreConstraints : <false>                                                       
+                                                                                                           */
+/*                                       mixin.hotSwap : <false>                                                       
+                                                                                                           */
+/*                                       mixin.env.obf : - <false>                                                     
+                                                                                                           */
+/*                             mixin.env.disableRefMap : - <false>                                                     
+                                                                                                           */
+/*                               mixin.env.remapRefMap : - <true>                                                      
+                                                                                                           */
+/*                       mixin.env.refMapRemappingFile : - <>                                                          
+                                                                                                           */
+/*                        mixin.env.refMapRemappingEnv : - <searge>                                                    
+                                                                                                           */
+/*                      mixin.env.allowPermissiveMatch : - <true>                                                      
+                                                                                                           */
+/*                            mixin.env.ignoreRequired : - <false>                                                     
+                                                                                                           */
+/*                               mixin.env.compatLevel : - <false>                                                     
+                                                                                                           */
+/*                          mixin.env.shiftByViolation : - <warn>                                                      
+                                                                                                           */
+/*                      mixin.initialiserInjectionMode : <default>                                                     
+                                                                                                           */
+/*               mixin.tunable.classReaderExpandFrames : - <false>                                                     
+                                                                                                           */
+/*                             mixin.conformVisibility : <true>                                                        
+                                                                                                           */
+/*                        mixin.autoMutateFinalSetters : <true>                                                        
+                                                                                                           */
+/**********************************************************************************************************************
+************************************************************************************************************/
+/*                                    UNSAFE_INJECTION : available=<true> enabled=<true>                               
+                                                                                                           */
+/*                       INJECTORS_IN_INTERFACE_MIXINS : available=<true> enabled=<false>                              
+                                                                                                           */
+/**********************************************************************************************************************
+************************************************************************************************************/
+/*                                       Detected Side : CLIENT                                                        
+                                                                                                           */
+/**********************************************************************************************************************
+************************************************************************************************************/
+[21:21:48] [main/INFO] [CleanMix]: Attempting to load Fernflower decompiler (Threaded mode)
+[21:21:48] [main/INFO] [CleanMix]: Fernflower decompiler was successfully initialised from mixinbooter-11.18.jar, exported classes will be decompiled in a separate thread
+[21:21:48] [main/INFO] [Srg2McpRemapper]: Initialized. Loaded 21622 mappings from C:\Users\郑龙鑫\.gradle\caches\minecraft\de\oceanlabs\mcp\mcp_stable\39\rfg_srgs\srg-mcp.srg
+[21:21:50] [main/INFO] [MixinBooter]: Finished gathering 4 mods, took 1757 ms.
+[21:21:50] [main/INFO] [FML]: Searching D:\forge\JEIPe\run\mods for mods
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.CoremodTweaker
+[21:21:50] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.fml.relauncher.FMLCorePlugin
+[21:21:50] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.classloading.FMLForgePlugin
+[21:21:50] [main/INFO] [GradleStart]: Injecting location in coremod com.cleanroommc.stripforgereq.StripLatestForgeRequirements
+[21:21:50] [main/INFO] [GradleStart]: Injecting location in coremod com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
+[21:21:50] [main/INFO] [GradleStart]: Injecting location in coremod zone.rong.mixinbooter.MixinBooterPlugin
+[21:21:50] [main/INFO] [LaunchWrapper]: Loading tweak class name zone.rong.mixinbooter.service.CoremodsRescuer
+[21:21:50] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Loading tweak class name org.spongepowered.asm.mixin.EnvironmentStateTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.AccessTransformerTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[21:21:50] [main/INFO] [MixinBooter]: Initializing MixinExtras...
+[21:21:50] [main/INFO] [MixinBooter]: Loading early loader com.cleanroommc.stripforgereq.StripLatestForgeRequirements for its mixins.
+[21:21:50] [main/INFO] [MixinBooter]: Adding [mixins.striplatestforgerequirements.json] mixin configuration.
+[21:21:50] [main/INFO] [MixinBooter]: Loading early loader com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker for its mixins.
+[21:21:50] [main/INFO] [MixinBooter]: Adding [mixins.osxnarratorblocker.json] mixin configuration.
+[21:21:50] [main/INFO] [MixinBooter]: Added mixinbooter-11.18.jar to the classloader to process its mixin manifest attributes.
+[21:21:50] [main/INFO] [MixinBooter]: Added jeipe-1.0.0-dev.jar to the classloader to process its mixin manifest attributes.
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class zone.rong.mixinbooter.service.CoremodsRescuer
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[21:21:50] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class org.spongepowered.asm.mixin.EnvironmentStateTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.AccessTransformerTweaker
+[21:21:50] [main/INFO] [GradleStart]: Remapping AccessTransformer rules...
+[21:21:50] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
+[21:21:50] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[21:21:50] [Client thread/INFO] [minecraft/Minecraft]: Setting user: Developer
+[21:21:52] [Client thread/INFO] [minecraft/Minecraft]: LWJGL Version: 2.9.4
+[21:21:52] [Client thread/INFO] [FML]: Could not load splash.properties, will create a default one
+[21:21:52] [Client thread/INFO] [MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[21:21:52] [Client thread/INFO] [FML]: -- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 1.8.0_452, Azul Systems, Inc.
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Azul Systems, Inc.
+	Memory: 1227058984 bytes (1170 MB) / 1722286080 bytes (1642 MB) up to 5726797824 bytes (5461 MB)
+	JVM Flags: 2 total; -Xms1G -Xmx6G
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: 
+	Loaded coremods (and transformers): 
+MixinBooter (mixinbooter-11.18.jar)
+  
+StripLatestForgeRequirements (strip-latest-forge-requirements-1.0-dev.jar)
+  
+OSXNarratorBlocker (osxnarratorblocker-1.0-dev.jar)
+  
+	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.6.0 NVIDIA 610.88' Renderer: 'NVIDIA GeForce RTX 5060 Ti/PCIe/SSE2'
+[21:21:52] [Client thread/INFO] [FML]: MinecraftForge v14.23.5.2847 Initialized
+[21:21:52] [Client thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.
+[21:21:52] [Decompiler Thread/INFO] [fernflower]: Decompiling net/minecraft/crash/CrashReport
+[21:21:52] [Client thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...
+[21:21:53] [Client thread/INFO] [FML]: Replaced 1227 ore ingredients
+[21:21:53] [Client thread/INFO] [FML]: Searching D:\forge\JEIPe\run\mods for mods
+[21:21:53] [Decompiler Thread/INFO] [fernflower]: Writing D:\forge\JEIPe\run\.mixin.out\java\net\minecraft\crash\CrashReport.java
+[21:21:53] [Decompiler Thread/INFO] [fernflower]: Decompiling net/minecraftforge/fml/common/LoadController
+[21:21:53] [Decompiler Thread/INFO] [fernflower]: Writing D:\forge\JEIPe\run\.mixin.out\java\net\minecraftforge\fml\common\LoadController.java
+[21:21:53] [Decompiler Thread/INFO] [fernflower]: Decompiling net/minecraftforge/fml/common/discovery/asm/ASMModParser
+[21:21:53] [Decompiler Thread/INFO] [fernflower]: Writing D:\forge\JEIPe\run\.mixin.out\java\net\minecraftforge\fml\common\discovery\asm\ASMModParser.java
+[21:21:53] [Decompiler Thread/INFO] [fernflower]: Decompiling net/minecraftforge/fml/common/FMLModContainer
+[21:21:53] [Decompiler Thread/INFO] [fernflower]: Writing D:\forge\JEIPe\run\.mixin.out\java\net\minecraftforge\fml\common\FMLModContainer.java
+[21:21:53] [Client thread/INFO] [FML]: Forge Mod Loader has identified 8 mods to load
+[21:21:53] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, mixinbooter, FML, forge, jeipe, jei, projecte] at CLIENT
+[21:21:53] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, mixinbooter, FML, forge, jeipe, jei, projecte] at SERVER
+[21:21:54] [Client thread/INFO] [minecraft/SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:JEI ProjectE Support, FMLFileResourcePack:Had Enough Items, FMLFileResourcePack:ProjectE
+[21:21:54] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
+[21:21:54] [Client thread/INFO] [FML]: Found 1168 ObjectHolder annotations
+[21:21:54] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[21:21:54] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[21:21:54] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[21:21:54] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.json
+[21:21:54] [Client thread/INFO] [FML]: Applying holder lookups
+[21:21:54] [Client thread/INFO] [FML]: Holder lookups applied
+[21:21:54] [Client thread/INFO] [FML]: Applying holder lookups
+[21:21:54] [Client thread/INFO] [FML]: Holder lookups applied
+[21:21:54] [Client thread/INFO] [FML]: Applying holder lookups
+[21:21:54] [Client thread/INFO] [FML]: Holder lookups applied
+[21:21:54] [Client thread/INFO] [FML]: Applying holder lookups
+[21:21:54] [Client thread/INFO] [FML]: Holder lookups applied
+[21:21:54] [Client thread/INFO] [FML]: Injecting itemstacks
+[21:21:54] [Client thread/INFO] [FML]: Itemstack injection complete
+[21:21:54] [Thread-3/INFO] [FML]: Using sync timing. 200 frames of Display.update took 81360200 nanos
+[21:21:57] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Found status: OUTDATED Target: 14.23.5.2859
+[21:21:57] [Forge Version Check/INFO] [forge.VersionCheck]: [projecte] Starting version check at https://raw.githubusercontent.com/sinkillerj/ProjectE/mc1.12.x/update.json
+[21:21:58] [Sound Library Loader/INFO] [minecraft/SoundManager]: Starting up SoundSystem...
+[21:21:58] [Thread-5/INFO] [minecraft/SoundManager]: Initializing LWJGL OpenAL
+[21:21:58] [Thread-5/INFO] [minecraft/SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[21:21:58] [Thread-5/INFO] [minecraft/SoundManager]: OpenAL initialized.
+[21:21:58] [Client thread/INFO] [FML]: Max texture size: 16384
+[21:21:58] [Client thread/INFO] [minecraft/TextureMap]: Created: 512x512 textures-atlas
+[21:21:59] [Sound Library Loader/INFO] [minecraft/SoundManager]: Sound engine started
+[21:21:59] [Client thread/INFO] [FML]: Applying holder lookups
+[21:21:59] [Client thread/INFO] [FML]: Holder lookups applied
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Created: 256x128 textures-atlas
+[21:21:59] [Client thread/INFO] [FML]: Injecting itemstacks
+[21:21:59] [Client thread/INFO] [FML]: Itemstack injection complete
+[21:21:59] [Client thread/INFO] [projecte]: Added 4 text pages for identifier introduction
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_alchemy_chest@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_interdiction_torch@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_transmutation_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_condenser@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_condenser_mk2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_rm_furnace@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_dm_furnace@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_dmPedestal@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 2 item pages for stack 1xtile.pe_collector_MK1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_collector_MK2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_collector_MK3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_relay_MK1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_relay_MK2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_relay_MK3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_nova_catalyst@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_nova_cataclysm@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 2 item pages for stack 1xitem.pe_philosophers_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 2 item pages for stack 1xitem.pe_alchemical_bag@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_repair_talisman@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_pick@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_axe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_shovel@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_sword@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_hoe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_shears@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_hammer@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_pick@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_axe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_shovel@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_sword@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_hoe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_shears@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_hammer@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_katar@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_morning_star@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_0@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_0@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_0@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_ring_iron_band@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_black_hole@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_archangel_smite@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_harvest_god@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_ignition@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_zero_ring@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_swrg@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_time_watch@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_evertide_amulet@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_volcanite_amulet@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_density@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_divining_rod_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_divining_rod_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_divining_rod_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_mercurial_eye@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_void_ring@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_arcana_ring@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_destruction_catalyst@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_hyperkinetic_lens@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_catalitic_lens@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_body_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_soul_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_mind_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_life_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_tome@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_transmutation_tablet@0
+[21:21:59] [Client thread/INFO] [projecte]: Built 81 standard pages
+[21:21:59] [Client thread/INFO] [projecte]: 5.0625
+[21:21:59] [Client thread/INFO] [projecte]: Built 5 dummy index pages
+[21:21:59] [Client thread/INFO] [projecte]: Built 3 index spreads
+[21:21:59] [Client thread/INFO] [projecte]: Built 44 spreads total
+[21:21:59] [Client thread/INFO] [projecte]: Added 4 text pages for identifier introduction
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_alchemy_chest@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_interdiction_torch@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_transmutation_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_condenser@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_condenser_mk2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_rm_furnace@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_dm_furnace@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_dmPedestal@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 2 item pages for stack 1xtile.pe_collector_MK1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_collector_MK2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_collector_MK3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_relay_MK1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_relay_MK2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_relay_MK3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_nova_catalyst@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xtile.pe_nova_cataclysm@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 2 item pages for stack 1xitem.pe_philosophers_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 2 item pages for stack 1xitem.pe_alchemical_bag@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_repair_talisman@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_pick@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_axe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_shovel@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_sword@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_hoe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_shears@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_hammer@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_pick@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_axe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_shovel@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_sword@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_hoe@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_shears@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_hammer@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_katar@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_morning_star@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_dm_armor_0@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_rm_armor_0@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_armor_0@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_ring_iron_band@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_black_hole@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_archangel_smite@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_harvest_god@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_ignition@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_zero_ring@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_swrg@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_time_watch@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_evertide_amulet@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_volcanite_amulet@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_gem_density@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_divining_rod_1@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_divining_rod_2@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_divining_rod_3@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_mercurial_eye@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_void_ring@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_arcana_ring@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_destruction_catalyst@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_hyperkinetic_lens@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_catalitic_lens@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_body_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_soul_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_mind_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_life_stone@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_tome@0
+[21:21:59] [Client thread/INFO] [projecte]: Added 1 item pages for stack 1xitem.pe_transmutation_tablet@0
+[21:21:59] [Client thread/INFO] [projecte]: Built 81 standard pages
+[21:21:59] [Client thread/INFO] [projecte]: 5.0625
+[21:21:59] [Client thread/INFO] [projecte]: Built 5 dummy index pages
+[21:21:59] [Client thread/INFO] [projecte]: Built 3 index spreads
+[21:21:59] [Client thread/INFO] [projecte]: Built 44 spreads total
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Starting Had Enough Items...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Registering recipe categories...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Registering recipe categories took 11.82 ms
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Registering mod plugins...
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.white`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.orange`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.magenta`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.light_blue`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.yellow`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.lime`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.pink`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.gray`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.silver`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.cyan`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.purple`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.blue`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.brown`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.green`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.red`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shield.decoration.black`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.white`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.orange`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.magenta`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.light_blue`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.yellow`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.lime`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.pink`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.gray`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.silver`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.cyan`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.purple`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.blue`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.brown`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.green`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.red`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/WARN] [FML]: Potentially Dangerous alternative prefix `minecraft` for name `jei.shulker.color.black`, expected `jei`. This could be a intended override, but in most cases indicates a broken mod.
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Registering mod plugins took 77.28 ms
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building recipe registry...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building recipe registry took 170.8 ms
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Registering advanced search...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Registering advanced search took 2.755 ms
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building ingredient filter and search trees...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building [default] search index...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building [default] search index took 25.59 ms
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building [tooltip] search index...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building [tooltip] search index took 13.96 ms
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [resource_id] search index...
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [resource_id] search index took 1.280 ms
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [color] search index...
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building ingredient filter and search trees took 138.6 ms
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [color] search index took 2.512 ms
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [oredict] search index...
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [oredict] search index took 281.3 μs
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [mod_name] search index...
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [mod_name] search index took 5.011 ms
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [creative_tab] search index...
+[21:21:59] [pool-3-thread-1/INFO] [Had Enough Items]: Asynchronously building [creative_tab] search index took 298.6 μs
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Loaded 0 custom collapsible groups
+[21:21:59] [Client thread/INFO] [Had Enough Items]: Building runtime...
+[21:22:00] [Client thread/INFO] [Had Enough Items]: Building runtime took 51.30 ms
+[21:22:00] [Client thread/INFO] [Had Enough Items]: Building favorites...
+[21:22:00] [Client thread/INFO] [Had Enough Items]: Building favorites took 1.782 ms
+[21:22:00] [Client thread/INFO] [Had Enough Items]: Building bookmarks...
+[21:22:00] [Client thread/INFO] [Had Enough Items]: Building bookmarks took 109.1 μs
+[21:22:00] [Client thread/INFO] [Had Enough Items]: Starting Had Enough Items took 586.1 ms
+[21:22:00] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 8 mods
+[21:22:00] [Decompiler Thread/INFO] [fernflower]: Decompiling com/mojang/text2speech/Narrator
+[21:22:00] [Decompiler Thread/INFO] [fernflower]: Writing D:\forge\JEIPe\run\.mixin.out\java\com\mojang\text2speech\Narrator.java
+[21:22:00] [Client thread/INFO] [mojang/NarratorWindows]: Narrator library for x64 successfully loaded
+[21:22:01] [Realms Notification Availability checker #1/INFO] [mojang/RealmsClient]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[21:24:34] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.24.34.png
+[21:25:15] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.25.15.png
+[21:25:39] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.25.39.png
+[21:27:00] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.27.00.png
+[21:27:46] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.27.46.png
+[21:29:45] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.29.45.png
+[21:30:27] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.30.27.png
+[21:31:07] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.31.07.png
+[21:31:53] [Client thread/INFO] [minecraft/GuiNewChat]: [CHAT] Saved screenshot as 2026-12-05_21.31.53.png
+
+> Task :runClient FAILED
+
+[Incubating] Problems report is available at: file:///D:/forge/JEIPe/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.7.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+16 actionable tasks: 2 executed, 14 up-to-date
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':runClient' (registered by plugin 'com.gtnewhorizons.retrofuturagradle').
+> Process 'command 'C:\Users\郑龙鑫\.gradle\jdks\azul_systems__inc_-8-amd64-windows.2\bin\java.exe'' finished with non-zer
+o exit value -805306369 (NTSTATUS 0xCFFFFFFF)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 51m 23s
